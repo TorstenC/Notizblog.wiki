@@ -2,7 +2,8 @@
 
 ##STM32F030F4P6##
 
-Unter 50ct [bei Aliexpress](http://www.aliexpress.com/wholesale?shipCountry=DE&SearchText=STM32F030F4P6&maxQuantity=50&isFreeShip=y&isAtmOnline=n&CatId=0&SortType=price_asc&needQuery=y&isUnitPrice=y)
+* [Unter 50ct bei Aliexpress](http://www.aliexpress.com/wholesale?shipCountry=DE&SearchText=STM32F030F4P6&maxQuantity=50&isFreeShip=y&isAtmOnline=n&CatId=0&SortType=price_asc&needQuery=y&isUnitPrice=y)
+* [Datenblatt](http://www.st.com/web/en/resource/technical/document/datasheet/DM00088500.pdf)
 
 #48 Pin (?? freie GPIOs)#
 
