@@ -6,6 +6,7 @@
 * [Datenblatt](http://www.st.com/web/en/resource/technical/document/datasheet/DM00088500.pdf) /
 [Referenz](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00091010.pdf) /
 [Programmierung](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf)
+* 5-Kanal-DMA für SPI, I2C, USART, ADC und Timer 1, 3, 16 und 17
 
 #48 Pin (?? freie GPIOs)#
 
