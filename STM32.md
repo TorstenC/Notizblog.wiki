@@ -9,7 +9,7 @@
 * 5-Kanal-DMA für SPI, I2C, USART, ADC und folgende Timer:
 
 | Nr | Bits | DMA |
-|:-:|---|---|
+|:-:|---|:-:|
 | 1 | 16 bit | X |
 | 3 | 16 bit | X |
 | 14 | 16 bit | - |
