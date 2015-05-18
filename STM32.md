@@ -8,13 +8,13 @@
 [Programmierung](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf)
 * 5-Kanal-DMA für SPI, I2C, USART, ADC und folgende Timer:
 
-| Nr | Bits | DMA |
-|:-:|---|:-:|
-| 1 | 16 bit | X |
-| 3 | 16 bit | X |
-| 14 | 16 bit | - |
-| 16 | 16 bit | X |
-| 17 | 16 bit | X |
+| Nr | Bits | DMA | Ch1 | Ch2 |  Ch3 |  Ch4 |
+|:--:|------|:---:|-----|-----|------|------|
+| 1  | 16   |  X  | 13/PA7 | 17/PA9 | 3: 14/PB1, 18/PA10 | |
+| 3  | 16   |  X  | 12/PA6 | 13/PA7 | |14/PB1 |
+| 14 | 16   |  -  | 10,PA4, 13/PA7, 14/PB1 | | |
+| 16 | 16 bit | X | 12/PA6 | | | |
+| 17 | 16 bit | X | 13/PA7 | | | |
 
 #48 Pin (?? freie GPIOs)#
 
