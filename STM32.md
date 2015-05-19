@@ -1,6 +1,11 @@
-#20 Pin (13 freie GPIOs)#
+##Anleitungen und Tipps##
 
-##STM32F030F4P6##
+* [STM32F1xx Tutorial](http://www.diller-technologies.de/stm32_wide.html)
+* [Timer als Frequenzzähler verwenden](http://www.fmf.uni-lj.si/~ponikvar/STM32F407%20project/Timer2_Counting.pdf)
+
+##20 Pin (13 freie GPIOs)##
+
+**STM32F030F4P6**
 
 * [Unter 50ct bei Aliexpress](http://www.aliexpress.com/wholesale?shipCountry=DE&SearchText=STM32F030F4P6&maxQuantity=50&isFreeShip=y&isAtmOnline=n&CatId=0&SortType=price_asc&needQuery=y&isUnitPrice=y)
 * [Datenblatt](http://www.st.com/web/en/resource/technical/document/datasheet/DM00088500.pdf) /
@@ -16,6 +21,6 @@
 | 16 |  16  | X | 12/PA6 | | | |
 | 17 |  16  | X | 13/PA7 | | | |
 
-#48 Pin (?? freie GPIOs)#
+##48 Pin (?? freie GPIOs)##
 
-##STM32F103C8T6##
+**STM32F103C8T6**
