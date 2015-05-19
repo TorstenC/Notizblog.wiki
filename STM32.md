@@ -1,7 +1,7 @@
 ##Anleitungen und Tipps##
 
 * [STM32F1xx Tutorial](http://www.diller-technologies.de/stm32_wide.html)
-* [Timer als Frequenzzähler verwenden](http://www.fmf.uni-lj.si/~ponikvar/STM32F407%20project/Timer2_Counting.pdf)
+* [Timer als Impuls-Zähler verwenden](http://www.fmf.uni-lj.si/~ponikvar/STM32F407%20project/Timer2_Counting.pdf)
 
 ##20 Pin (13 freie GPIOs)##
 
