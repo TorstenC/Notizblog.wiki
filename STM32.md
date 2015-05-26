@@ -1,6 +1,7 @@
 ##Anleitungen und Tipps##
 
 * [STM32F1xx Tutorial](http://www.diller-technologies.de/stm32_wide.html)
+* [STM32F0xx Standard Peripheral Library](http://www.han-ese.nl/STM32/stm32f0stdlibrary/html/index.html)
 * [Timer als Impuls-Zähler verwenden](http://www.fmf.uni-lj.si/~ponikvar/STM32F407%20project/Timer2_Counting.pdf)
 
 ##20 Pin (13 freie GPIOs)##
