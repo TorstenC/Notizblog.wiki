@@ -1,0 +1,1 @@
+* [Pierre Corbeil - Class B amplifier has automatic bias](http://www.edn.com/design/analog/4312916/Class-B-amplifier-has-automatic-bias)
