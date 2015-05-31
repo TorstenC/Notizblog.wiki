@@ -6,9 +6,9 @@ Eine preiswerte Platine, um einen VID28 Doppel-Schrittmotor als Sensor und/oder 
 
 ### Realisierung
 Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannungen für die Schrittmotoren in den VID28-Modulen erzeugen zu können, werden die Schrittmotoren mit bis zu 10V angetrieben. Da hierfür nur 20mA benötigt werden, kommen DA-Umsetzer und Operationsverstärker zum Einsatz, denn sie sind billiger und verursachen weniger Störungen (EMV) als PWM und H-Brücken.
-* 16-Bit 2-Kanal DAC PT8211
+* 16-Bit 2-Kanal DAC [PT8211](PT8211)
 * LM324 4-fach Operationsverstärker,  
-wahlweise ...(?)
+wahlweise auch den MC33204
 
 Zur Steuerung wird der µC STM32F030F4P6 eingesetzt. Die Pin-Belegung:
 
