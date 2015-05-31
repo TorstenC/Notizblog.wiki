@@ -15,18 +15,18 @@ Zur Steuerung wird der µC STM32F030F4P6 eingesetzt. Die Pin-Belegung:
 | 3 | - | frei|
 | 4 | NRST  | (BOOT)|
 | 5 | VDDA | (Supply)|
-| 6 | ADC_IN0 | Shunt 1|
-| 7 | ADC_IN1 | Shunt 2|
-| 8 | ADC_IN2 | Shunt 3|
-| 9 | ADC_IN3 | Shunt 4|
-| 10 | TIM14_CH1 | PT8211 - WS|
-| 11 | SPI1_SCK | PT8211 - BCK|
-| 12 | TIM14_CH1, ADC_IN6 | Hall / Counter|
-| 13 | SPI1_MOSI | PT8211 - DIN|
-| 14 | TIM3_CH4 | BCK-Select|
+| 6 | (PA0) ADC_IN0 | Shunt 1|
+| 7 | (PA1) ADC_IN1 | Shunt 2|
+| 8 | (PA2) ADC_IN2 | Shunt 3|
+| 9 | (PA3) ADC_IN3 | Shunt 4|
+| 10 | (PA4) TIM14_CH1 | PT8211 - WS|
+| 11 | (PA5) SPI1_SCK | PT8211 - BCK|
+| 12 | (PA6) TIM14_CH1, ADC_IN6 | Hall / Counter|
+| 13 | (PA7) SPI1_MOSI | PT8211 - DIN|
+| 14 | (PB1) TIM3_CH4 | BCK-Select|
 | 15 | VSS | (Supply)|
 | 16 | VDD | (Supply)|
-| 17 | USART1_TX | Bootloader, Debug, RS485 RX|
-| 18 | USART1_RX | Bootloader, Debug, RS485 TX|
+| 17 | (PA9) USART1_TX | Bootloader, Debug, RS485 TX|
+| 18 | (PA10) USART1_RX | Bootloader, Debug, RS485 RX|
 | 19 | SWDIO | (SWIM)|
 | 20 | SWCLK | (SWIM)|
