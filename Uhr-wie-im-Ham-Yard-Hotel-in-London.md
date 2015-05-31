@@ -1,0 +1,32 @@
+Siehe auch im Thread: [Uhr wie im Ham Yard Hotel in London](https://www.mikrocontroller.net/topic/363437)
+
+### Realisierung
+Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannungen für die Schrittmotoren erzeugen zu können, werden die Schrittmotoren in den VID28-Modulen  mit bis zu 10V angetrieben. Da hierfür nur 20mA benötigt werden, kommen DA-Umsetzer und Operationsverstärker zum Einsatz, denn sie sind billiger und verursachen weniger Störungen (EMV) als PWM und H-Brücken.
+* 16-Bit 2-Kanal DAC PT8211
+* LM324 4-fach Operationsverstärker,  
+wahlweise ...(?)
+
+Zur Steuerung wird der µC STM32F030F4P6 eingesetzt. Die Pin-Belegung:
+
+| Pin | µC-Funktion | Uhr-Funktion|
+|:--:|:--:|:---|
+| 1 | BOOT0 | (BOOT)|
+| 2 | PF0 Out | RS485-OE|
+| 3 | - | frei|
+| 4 | NRST  | (BOOT)|
+| 5 | VDDA | (Supply)|
+| 6 | ADC_IN0 | Shunt 1|
+| 7 | ADC_IN1 | Shunt 2|
+| 8 | ADC_IN2 | Shunt 3|
+| 9 | ADC_IN3 | Shunt 4|
+| 10 | TIM14_CH1 | PT8211 - WS|
+| 11 | SPI1_SCK | PT8211 - BCK|
+| 12 | TIM14_CH1, ADC_IN6 | Hall / Counter|
+| 13 | SPI1_MOSI | PT8211 - DIN|
+| 14 | TIM3_CH4 | BCK-Select|
+| 15 | VSS | (Supply)|
+| 16 | VDD | (Supply)|
+| 17 | USART1_TX | Bootloader, Debug, RS485 RX|
+| 18 | USART1_RX | Bootloader, Debug, RS485 TX|
+| 19 | SWDIO | (SWIM)|
+| 20 | SWCLK | (SWIM)|
