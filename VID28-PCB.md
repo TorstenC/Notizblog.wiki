@@ -9,31 +9,30 @@ Doppelachsiger Dreh-Drückgeber mit programmierbarer hapischer Rückmeldung.
 
 ### Realisierung
 Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannungen für die Schrittmotoren in den VID28-Modulen erzeugen zu können, werden die Schrittmotoren mit bis zu 10V angetrieben. Da hierfür nur 20mA benötigt werden, kommen DA-Umsetzer und Operationsverstärker zum Einsatz, denn sie sind billiger und verursachen weniger Störungen (EMV) als PWM und H-Brücken.
-* 16-Bit 2-Kanal DAC [PT8211](PT8211)
-* LM324 4-fach Operationsverstärker,  
-wahlweise auch den MC33204
+* 16-Bit 2-Kanal DAC [PT8211](PT8211) (ca. 10ct)
+* 4-fach Operationsverstärker: LM324 (ca. 5ct) oder MC33204
 
-Zur Steuerung wird der µC STM32F030F4P6 eingesetzt. Die Pin-Belegung:
+Zur Steuerung wird der µC [STM32F030F4P6](STM32F030F4P6) (ca. 50ct) eingesetzt. Die Pin-Belegung:
 
-| Pin | µC-Funktion | Uhr-Funktion|
-|:--:|:--:|:---|
-| 1 | BOOT0 | (BOOT)|
-| 2 | PF0 Out | RS485-OE|
-| 3 | - | frei|
-| 4 | NRST  | (BOOT)|
-| 5 | VDDA | (Supply)|
-| 6 | (PA0) ADC_IN0 | Shunt 1|
-| 7 | (PA1) ADC_IN1 | Shunt 2|
-| 8 | (PA2) ADC_IN2 | Shunt 3|
-| 9 | (PA3) ADC_IN3 | Shunt 4|
-| 10 | (PA4) TIM14_CH1 | PT8211 - WS|
-| 11 | (PA5) SPI1_SCK | PT8211 - BCK|
-| 12 | (PA6) TIM14_CH1, ADC_IN6 | Hall / Counter|
-| 13 | (PA7) SPI1_MOSI | PT8211 - DIN|
-| 14 | (PB1) TIM3_CH4 | BCK-Select|
-| 15 | VSS | (Supply)|
-| 16 | VDD | (Supply)|
-| 17 | (PA9) USART1_TX | Bootloader, Debug, RS485 TX|
-| 18 | (PA10) USART1_RX | Bootloader, Debug, RS485 RX|
-| 19 | SWDIO | (SWIM)|
-| 20 | SWCLK | (SWIM)|
+| Pin | GPIO | µC-Funktion | Uhr-Funktion | Kommentar |
+|:--:|:--:|:--:|:---|:---|
+| 1 |  | BOOT0 | (BOOT) | Kann über einen Pin auf der Stiftleiste auf 1 gezogen werden, zum flashen |
+| 2 | PF0 | Output | RS485-OE | Output-Enable des optionalen RS-485-Treibers |
+| 3 | PF1 | Input | Taster | Taster für die Umsetzung als Dreh-Drück-Bedienelement |
+| 4 |  | NRST  | (BOOT) | Kann über einen Pin auf der Stiftleiste auf 0 gezogen werden, zum flashen |
+| 5 |  | VDDA | (Supply) | Analog-Referenzspannung, wird über separaten Spannungsregler erzeugt |
+| 6 | PA0  | ADC_IN0 | Shunt 1 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 7 | PA1 | ADC_IN1 | Shunt 2 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 8 | PA2 | ADC_IN2 | Shunt 3 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 9 | PA3 | ADC_IN3 | Shunt 4 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 10 | PA4 | TIM14_CH1 | PT8211 - WS | Word-Select für Digital-Analog-Umsetzer |
+| 11 | PA5 | SPI1_SCK | PT8211 - BCK | Bit-Clock für Digital-Analog-Umsetzer, wird per BCK-Select umgeschaltet |
+| 12 | PA6 | TIM14_CH1, ADC_IN6 | Hall / Counter | Je nach Bestückungsvariante: Spannung ais Hall-Sensor oder Frequenz aus RC-Schwingkreis für das Homing |
+| 13 | PA7 | SPI1_MOSI | PT8211 - DIN | Data-Input für Digital-Analog-Umsetzer |
+| 14 | PB1  | TIM3_CH4 | BCK-Select | Umschaltung für das PT8211-BCK-Signal, um zwei DAUs an einem SPI betreiben zu können |
+| 15 |  | VSS | (Supply) | Versorgungs- und Signal-Masse |
+| 16 |  | VDD | (Supply) | Spannungsversorgung, wird über separaten Spannungsregler erzeugt |
+| 17 | PA9 | USART1_TX | Bootloader, Debug, RS485 TX | TX-Ausgang für USB-VCOM und RS-485 |
+| 18 | PA10 | USART1_RX | Bootloader, Debug, RS485 RX | RX-Eingang für USB-VCOM und RS-485 |
+| 19 | PA13 | SWDIO | (SWIM) | SWIM-Anschluss für ISP und ICD |
+| 20 | PA14 | SWCLK | (SWIM) | SWIM-Anschluss für ISP und ICD |
