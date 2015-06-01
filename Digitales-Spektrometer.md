@@ -10,7 +10,8 @@ Bei rakuten.de und astromedia.eu gibt es die Durchlicht-Beugungsgitter mit 1.000
 * Thread [CCD linear sensor](https://www.mikrocontroller.net/topic/368127)
 * Thread [PC-Spektrometer - Problem mit Linien-CCD (AVR)](https://www.mikrocontroller.net/topic/106641)
 * Artikel [Digitales PC-Spektrometer](https://www.mikrocontroller.net/articles/Digitales_PC-Spektrometer)
-* Beitrag "Spektrometer für den Lichtwellenbereich": [Funkamateur 11/2010](http://www.box73.de/product_info.php?products_id=2284), S. 1168  
+* Beitrag "Spektrometer für den Lichtwellenbereich":  
+[Funkamateur 11/2010](http://www.box73.de/product_info.php?products_id=2284), S. 1168  
 ➜ [Ergänzungen als ZIP](http://www.funkamateur.de/tl_files/downloads/hefte/2010/franke_spektrometer.zip)
 * Beitrag "Messwerterfassung für das Spektrum des sichtbaren Lichts": Funkamateur 6/2015, S. 630  
 ➜ [Ergänzungen als ZIP](http://www.funkamateur.de/tl_files/downloads/hefte/2015/sander_spektrum.zip)
