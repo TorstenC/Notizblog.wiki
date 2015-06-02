@@ -11,10 +11,15 @@ Für Bestellungen bei Eureca unter 100€ kommt ein Mindermengenzuschlag dazu, d
 Im SM200 CCD Spectrometer werden Sony ILX511 verbaut.  
 Der ILX554A scheint eine gleichmäßigere spektrale Empfindlichkeit zu haben als der ILX554B, wird nicht mehr hergestellt, ist aber noch bei AliExpress zu finden.
 
+**Hohlspiegel:**  
+Idee: Eine biegsame Spiegel-Oberfläche in einen per Laser-Cutting hergestellten Parabel-förmigen Schlitz einpassen.  
+* Kandidat 1: [RAYHER-2707200](http://rayher-hobby-shop.de/Papiergestaltung-oxid/Metallic-Folien/Alu-Spiegelfolie-20x30-cm-oxid.html), oder [bei Amazon](http://www.amazon.de//dp/B004ZC46XG/)
+* Kandidat 2: [Spiegeldes Alu-Blech aus China](http://www.aliexpress.com/item/-/32335036118.html)
+
 **Beugungsgitter:**  
 Bei rakuten.de und astromedia.eu gibt es die Durchlicht-Beugungsgitter mit 1.000 Linien pro mm in der Größe für vier Dias. Wegen der Portokosten sind Sammelbestellungen und '_klein schneiden_' sinnvoll.
 
-**Alternativen**  
+**Alternativen:**  
 Reflexionsgitter sind genauer, wären aber deutlich teurer. Im Artikel ["How Does a Spectrometer Work?"](http://bwtek.com/spectrometer-introduction/) wird der Aufbau verschiedener Reflexionsgitter-Spektrometer beschrieben.  
 Ein neuer Sensor, das [C12666MA Micro-Spectrometer](http://www.hamamatsu.com/resources/pdf/ssd/c12666ma_kacc1216e.pdf) verspricht zukünftig eine einfache und kompakte Lösung. Aktuell sind [C12666MA Breakout-Boards](https://www.tindie.com/products/PureEngineering/arduino-c12666ma-micro-spectrometer-/) aber noch sehr teuer.
 
