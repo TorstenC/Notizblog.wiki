@@ -8,12 +8,13 @@ Der Geschäftsführer der Eureca Messtechnik GmbH, Herr Dipl.-Phys. Jürgen Beck
 Einzelstücke hiervon kosten 13,45€ zzgl. MWSt. und Versand (Stand: November 2014).  
 Für Bestellungen bei Eureca unter 100€ kommt ein Mindermengenzuschlag dazu, daher sind Sammelbestellungen sinnvoll.
 
-Im SM200 CCD Spectrometer werden Sony ILX511 verbaut.  
+Im SM200 CCD Spectrometer werden Sony ILX511 verbaut.
+
 Der ILX554A scheint eine gleichmäßigere spektrale Empfindlichkeit zu haben als der ILX554B, wird nicht mehr hergestellt, ist aber noch bei AliExpress zu finden.
 
 **Hohlspiegel:**  
 Idee: Eine biegsame Spiegel-Oberfläche in einen per Laser-Cutting hergestellten Parabel-förmigen Schlitz einpassen.  
-* Kandidat 1: [RAYHER-2707200](http://rayher-hobby-shop.de/Papiergestaltung-oxid/Metallic-Folien/Alu-Spiegelfolie-20x30-cm-oxid.html), oder [bei Amazon](http://www.amazon.de//dp/B004ZC46XG/)
+* Kandidat 1: [RAYHER-2707200](http://rayher-hobby-shop.de/Papiergestaltung-oxid/Metallic-Folien/Alu-Spiegelfolie-20x30-cm-oxid.html)-Spiegelfolie, auch [bei Amazon](http://www.amazon.de//dp/B004ZC46XG/)
 * Kandidat 2: [Spiegeldes Alu-Blech aus China](http://www.aliexpress.com/item/-/32335036118.html)
 
 **Beugungsgitter:**  
@@ -33,3 +34,5 @@ Ein neuer Sensor, das [C12666MA Micro-Spectrometer](http://www.hamamatsu.com/res
 * Beitrag "Messwerterfassung für das Spektrum des sichtbaren Lichts":  
 Funkamateur 6/2015, S. 630  
 ➜ [Ergänzungen als ZIP](http://www.funkamateur.de/tl_files/downloads/hefte/2015/sander_spektrum.zip)
+* [Spectrometer-Curriculum](http://publiclab.org/wiki/spectrometer-curriculum)
+* [Foldable Mini-Spectrometer](http://store.publiclab.org/products/foldable-mini-spectrometer)
