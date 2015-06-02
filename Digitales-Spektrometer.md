@@ -14,7 +14,9 @@ Der ILX554A scheint eine gleichmäßigere spektrale Empfindlichkeit zu haben als
 **Beugungsgitter:**  
 Bei rakuten.de und astromedia.eu gibt es die Durchlicht-Beugungsgitter mit 1.000 Linien pro mm in der Größe für vier Dias. Wegen der Portokosten sind Sammelbestellungen und '_klein schneiden_' sinnvoll.
 
-Reflexionsgitter sind genauer, wären aber deutlich teurer.
+**Alternativen**  
+Reflexionsgitter sind genauer, wären aber deutlich teurer. Im Artikel ["How Does a Spectrometer Work?"](http://bwtek.com/spectrometer-introduction/) wird der Aufbau verschiedener Reflexionsgitter-Spektrometer beschrieben.  
+Ein neuer Sensor, das [C12666MA Micro-Spectrometer](http://www.hamamatsu.com/resources/pdf/ssd/c12666ma_kacc1216e.pdf) verspricht zukünftig eine einfache und kompakte Lösung. Aktuell sind [C12666MA Breakout-Boards](https://www.tindie.com/products/PureEngineering/arduino-c12666ma-micro-spectrometer-/) aber noch sehr teuer.
 
 **Links dazu:**
 * Thread [CCD linear sensor](https://www.mikrocontroller.net/topic/368127)
