@@ -2,8 +2,8 @@
 **STM8S103F3P6**  
 * Thread '[µC mit 1K SRAM für 24ct](https://www.mikrocontroller.net/topic/357076#4105933)': **"Da ist ja schon ein FlipFlop teurer"**
 * IDE: [Kickstart, size-limited Evaluation license of IAR Embedded Workbench](http://supp.iar.com/Download/SW/?item=EWSTM8-EVAL)
-* [STM8S/A Standard peripheral library](http://www.st.com/web/catalog/tools/FM147/CL1794/SC1807/SS1754/PF258009)
-* Die Boards sind billiger als ein Arduino Pro Mini: [Beschreibung 2](http://www.cnx-software.com/2015/01/18/one-dollar-development-board/), [Beschreibung 2](http://www.buyincoins.com/item/57406.html)
+* STM8S/A Standard peripheral library: [Doku](http://stm32.kosyak.info/doc/group___s_t_m32_f10x___std_periph___driver.html), [Download](http://www.st.com/web/catalog/tools/FM147/CL1794/SC1807/SS1754/PF258009)
+* Boards, billiger als Arduino Pro Mini: [Beschreibung 2](http://www.cnx-software.com/2015/01/18/one-dollar-development-board/), [Beschreibung 2](http://www.buyincoins.com/item/57406.html)
 
 ### STM32
 | Bezeichnung | Pins | GPIOs | Preis | Board | Kommentar |
