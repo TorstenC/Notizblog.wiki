@@ -1,6 +1,6 @@
 ### STM8
 **STM8S103F3P6**  
-* siehe Thread '[µC mit 1K SRAM für 24ct](https://www.mikrocontroller.net/topic/357076#4105933)'
+* siehe Thread '[µC mit 1K SRAM für 24ct](https://www.mikrocontroller.net/topic/357076#4105933)': **"Da sind ja schon ein par FlipFlops teurer"**
 * IDE: [Kickstart, size-limited Evaluation license of IAR Embedded Workbench](http://supp.iar.com/Download/SW/?item=EWSTM8-EVAL)
 * Die Boards sind billiger als ein Arduino Pro Mini: [Beschreibung 2](http://www.cnx-software.com/2015/01/18/one-dollar-development-board/), [Beschreibung 2](http://www.buyincoins.com/item/57406.html)
 
