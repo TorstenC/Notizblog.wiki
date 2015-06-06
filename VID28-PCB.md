@@ -11,6 +11,7 @@ Doppelachsiger Dreh-Drückgeber mit programmierbarer hapischer Rückmeldung.
 Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannungen für die Schrittmotoren in den VID28-Modulen erzeugen zu können, werden die Schrittmotoren mit bis zu 10V angetrieben. Da hierfür nur 20mA benötigt werden, kommen DA-Umsetzer und Operationsverstärker zum Einsatz, denn sie sind billiger und verursachen weniger Störungen (EMV) als PWM und H-Brücken.
 * 16-Bit 2-Kanal DAC [PT8211](PT8211) (ca. 10ct)
 * 4-fach Operationsverstärker: LM324 (ca. 5ct) oder MC33204
+* Siehe ['VID28-als-Generator.png'](https://www.mikrocontroller.net/topic/363437#4147581)
 
 Zur Steuerung wird entweder der µC [STM32F030F4P6](STM32F030F4P6) (ca. 50ct, 3,3V)
 oder der [STM8S103F3P6](STM8S103F3P6) (ca. 25ct, 5,0V) eingesetzt.
