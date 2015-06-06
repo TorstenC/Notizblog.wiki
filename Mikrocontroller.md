@@ -1,11 +1,11 @@
 ### STM8
 **[STM8S103F3P6](STM8S103F3P6)**  
-* 2.95 to 5.5 V operating voltage
-* 15 GPIOS + SWIM
+* 2.95 **to 5.5 V** operating voltage
+* 15 GPIOS + SWIM, kein DMA
 * Thread '[µC mit 1K SRAM für 24ct](https://www.mikrocontroller.net/topic/357076#4105933)': **"Da ist ja schon ein FlipFlop teurer"**
 
 ### STM32
-* Standard operating voltage 2.40 to 3.60 V
+* Standard operating voltage 2.40 to 3.60 V + DMA
 
 | Bezeichnung | Pins | GPIOs | Preis | Board | Kommentar |
 |:---|:--:|:--:|:--:|:--:|:---|
