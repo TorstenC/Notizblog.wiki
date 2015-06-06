@@ -1,5 +1,5 @@
 ### Ziel
-Eine preiswerte Platine, um einen VID28 Doppel-Schrittmotor [Zeiger-Modul](Zeiger-Module) als Sensor und/oder Aktor zu benutzen.
+Eine preiswerte Platine, um einen VID28 Doppel-Schrittmotor ([Zeiger-Modul](Zeiger-Module)) als Sensor und/oder Aktor zu benutzen.
 * **Sensor**:  
 Drehwinkel und Dreggeschwindigkeit ermitteln
 * **Aktor**:  
