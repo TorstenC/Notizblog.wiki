@@ -12,7 +12,18 @@ Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannung
 * 16-Bit 2-Kanal DAC [PT8211](PT8211) (ca. 10ct)
 * 4-fach Operationsverstärker: LM324 (ca. 5ct) oder MC33204
 
-Zur Steuerung wird der µC [STM32F030F4P6](STM32F030F4P6) (ca. 50ct) eingesetzt. Die Pin-Belegung:
+Zur Steuerung wird entweder der µC [STM32F030F4P6](STM32F030F4P6) (ca. 50ct, 3,3V)
+oder der [STM8S103F3P6](STM8S103F3P6) (ca. 25ct, 5,0V) eingesetzt.
+
+| | STM8S103F3P6 | STM32F030F4P6 |
+|:---|:--:|:--:|
+| Versorgung | 5V, wie DAC| 3,3V, dafür separat für ADC |
+| Remote-Schnittstelle | UART (auch zum Debuggen oder für Bootloader) | I²C |
+| DMA | nein | ja |
+
+### Pin-Belegungen
+
+#### Pin-Belegung STM32F030F4P6
 
 | Pin | GPIO | µC-Funktion | Uhr-Funktion | Kommentar |
 |:--:|:--:|:--:|:---|:---|
@@ -36,3 +47,28 @@ Zur Steuerung wird der µC [STM32F030F4P6](STM32F030F4P6) (ca. 50ct) eingesetzt.
 | 18 | PA10 | USART1_RX | Bootloader, Debug, RS485 RX | RX-Eingang für USB-VCOM und RS-485 |
 | 19 | PA13 | SWDIO | (SWIM) | SWIM-Anschluss für ISP und ICD |
 | 20 | PA14 | SWCLK | (SWIM) | SWIM-Anschluss für ISP und ICD |
+
+#### Pin-Belegung STM8S103F3P6
+
+| Pin | GPIO | µC-Funktion | Uhr-Funktion | Kommentar |
+|:--:|:--:|:--:|:---|:---|
+| 1 | D4 | TIM2_CH1 | Counter | Bestückungsvariante: Frequenz aus RC-Schwingkreis für das Homing |
+| 2 | D5 | ADC_IN5 | Shunt 4 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 3 | D6 | ADC_IN6 | Shunt 3 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 4 | - | NRST  | (SWIM) | SWIM-Anschluss für ISP und ICD |
+| 5 | A1 | Output | BCK-Select | Umschaltung für das PT8211-BCK-Signal, um zwei DAUs an einem SPI betreiben zu können |
+| 6 | A2 | Input | Taster | Taster für die Umsetzung als Dreh-Drück-Bedienelement |
+| 7 | - | VSS | (Supply) | Versorgungs- und Signal-Masse |
+| 8 | - | Reg.-Capa | (1.8V-Capa) | (externer Kondensator) |
+| 9 | - | VDD | (Supply) | Spannungsversorgung, über Spannungsregler |
+| 10 | A3 |  | (frei) | (freier Pin) |
+| 11 | B5 | I2C SDA | I²C SDA | Fernsteuerung der Uhr über I²C |
+| 12 | B4 | I2C SCL | I²C SCL | Fernsteuerung der Uhr über I²C |
+| 13 | C3 |  | (frei) | (freier Pin) |
+| 14 | C4 | ADC_IN0 | Shunt 1 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 15 | C5 | SPI1_SCK | PT8211 - BCK | Bit-Clock für Digital-Analog-Umsetzer, wird per BCK-Select umgeschaltet |
+| 16 | C6 | SPI1_MOSI | PT8211 - DIN | Data-Input für Digital-Analog-Umsetzer |
+| 17 | C7 | Output | PT8211 - WS | Word-Select für Digital-Analog-Umsetzer |
+| 18 | D1 | SWIM | (SWIM) | SWIM-Anschluss für ISP und ICD |
+| 19 | D2 | ADC_IN3 | Shunt 2 | Spannungsabfall am Shunt vor der Motor-Wicklung, ±20mA ≙ 0..3,3V |
+| 20 | D3 | ADC_IN4 | Hall | Bestückungsvariante: Spannung aus Hall-Sensor für das Homing |
