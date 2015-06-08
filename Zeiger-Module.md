@@ -1,4 +1,4 @@
-Es gibt verschiedene Module mit Schrittmotoren, um Zeiger in eimem Kombi-Instrument (instrument cluster) zu bewegen.
+Es gibt verschiedene Module mit Schrittmotoren, um Zeiger in eimem Kombi-Instrument (instrument cluster) zu bewegen. **Ansteuerung: Siehe [VID28-PCB](VID28-PCB)**.
 
 **Module mit einer Achse**
 
