@@ -1,0 +1,3 @@
+Siehe:
+* Thread [Sensor mit CAN- Schnittstelle auslesen](https://www.mikrocontroller.net/topic/368778#4158193)
+* …
