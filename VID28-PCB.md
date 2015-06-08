@@ -1,13 +1,16 @@
 ### Ziel
 Eine preiswerte Platine, um einen VID28 Doppel-Schrittmotor ([Zeiger-Modul](Zeiger-Module)) als Sensor und/oder Aktor zu benutzen.  
-Noch preiswertete Alternative: Ein Layout, bei dem zwei gleiche PCBs für einen Doppel-Schrittmotor verbunden werden und dann für Zeiger-Module mit _einer_ Achse ein einzelnes PCB genutzt wird.
+Nachtrag: Ein Layout, bei dem zwei gleiche PCBs für einen Doppel-Schrittmotor verbunden werden und dann für Zeiger-Module mit _einer_ Achse ein einzelnes PCB genutzt wird.
 
 * **Sensor**:  
 Drehwinkel und Dreggeschwindigkeit ermitteln
 * **Aktor**:  
 Siehe auch Thread: [Uhr wie im Ham Yard Hotel in London](https://www.mikrocontroller.net/topic/363437)
 * **Sensor und Aktor**:  
-Doppelachsiger Dreh-Drückgeber mit programmierbarer hapischer Rückmeldung.
+Doppelachsiger Dreh-Drückgeber mit programmierbarer hapischer Rückmeldung.  
+Nachtrag: Das geht vielleicht nicht zufriedenstellend, wenn man sehr langsam dreht, weil der Motor dabei im Open-Loop-Betrieb laufen muss. Die Zeiger-Module haben eine große Über- bzw. Untersetzung, das muss man ausprobieren.
+
+Sehr guter Artikel dazu: [Sensorlose Regelung von Schrittmotoren](http://de.nanotec.com/support/application-notes/sensorlose-regelung-von-schrittmotoren/)
 
 ### Realisierung
 Um bei hohen Drehzahlen trotz der Induktionsspannungen ausreichend hohe Spannungen für die Schrittmotoren in den VID28-Modulen erzeugen zu können, werden die Schrittmotoren mit bis zu 10V angetrieben. Da hierfür nur 20mA benötigt werden, kommen DA-Umsetzer und Operationsverstärker zum Einsatz, denn sie sind billiger und verursachen weniger Störungen (EMV) als PWM und H-Brücken.
