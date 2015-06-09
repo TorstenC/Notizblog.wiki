@@ -1,4 +1,4 @@
-Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/368640)"
+Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/368640?goto=4159649#4159649)"
 
 **Bauteile und Preise:**
 
