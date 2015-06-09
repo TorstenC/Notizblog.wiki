@@ -2,8 +2,8 @@ Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/
 
 **Bauteile und Preise:**
 * Schrittmotoren:  
-Gesucht sind Stepper wie [dieser, also mit 3mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))  
-Angesetzter Preis: [180ct für zwei Stepper, vielleicht diese](http://www.aliexpress.com/item/-/1987383551.html)?
+Gesucht sind Stepper wie [dieser, also mit 2mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))  
+Angesetzter Preis: 230ct für zwei 15mm-Stepper, z.B. [1](http://www.aliexpress.com/item/-/1987383551.html), [2](http://www.aliexpress.com/item/-/32328580054.html), [3](http://www.aliexpress.com/item/-/32263346061.html), [4](http://www.aliexpress.com/item/-/1609183272.html), [5](http://www.aliexpress.com/item/-/1783791859.html)
 * L293 Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
 * [Rhino 610mAh 3S 11.1v 20C Lipoly Pack für 500ct](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=7308) incl. Versand
@@ -11,7 +11,7 @@ Angesetzter Preis: [180ct für zwei Stepper, vielleicht diese](http://www.aliexp
 * 16mm-Räder [(zwei Stück für 60ct)](http://www.aliexpress.com/snapshot/6717312652.html)
 * [PCB für 180ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html) (12 PCBs für $14.90 + Registered Air Mail $6.43)
 
-BOM-Zwischenstand: 60 + 150 + 130 + 60 + 180 + 180 = **760ct** (12,60€ incl. Akku)  
+BOM-Zwischenstand: 230 + 60 + 150 + 130 + 60 + 180 = **810ct** (13,10€ incl. Akku)  
 Es kommen noch 'Hühnerfutter', Steckverbinder usw. dazu.
 
 ![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
@@ -19,7 +19,7 @@ Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye ca
 
 **Andere Bauteile Zum Vergleich:**
 * Die ursprünglich geplanten [Zeiger-Module](Zeiger-Module) als Motoren haben - verglichen zum Preis von über 2€ - ein recht geringes Drehmoment von etwa 1mNm
-* [Diese Stepper aus Autofokus-Objektiven](http://www.aliexpress.com/snapshot/6710026782.html) sind vermutlich vergleichbar [zu diesen](http://www.alibaba.com/product-detail/S06PM-dc-stepper-motor-for-camera_60165719282.html) und haben damit ein viel zu geringes Drehmoment (Holding Torque = 1.2g.cm = 0,1mNm).  
+* [Diese Stepper aus Autofokus-Objektiven](http://www.aliexpress.com/snapshot/6710026782.html) (vergleichbar [zu diesen](http://www.alibaba.com/product-detail/S06PM-dc-stepper-motor-for-camera_60165719282.html)) haben ein zu geringes Drehmoment (Holding Torque = 1.2g.cm = 0,1mNm).  
 * Bei **Bürstenmotoren** benötigt man gegenüber Schrittmotoren einen Rad-Sensor oder eine andere Art der Positionsbestimmung, sonst rollt der Segway irgendwann langsam weg, **Stichwort "self balancing robot"**, wie hier bei dem  
  - ["Balance Robot **without Wheel Sensor**"](https://www.youtube.com/watch?v=eLpIY7Tf4Vs),  
  - ["PIDDYBOT"](https://www.youtube.com/watch?v=S9BQsCDw53s),  
