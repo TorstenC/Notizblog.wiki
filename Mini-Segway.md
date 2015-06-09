@@ -17,7 +17,7 @@ Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye ca
 
 **Andere Bauteile Zum Vergleich:**
 * Bei **Bürstenmotoren** benötigt man gegenüber Schrittmotoren einen Rad-Sensor oder eine andere Art der Positionsbestimmung, sonst rollt der Segway irgendwann langsam weg, **Stichwort "self balancing robot"**, wie hier bei dem  
- - ["Balance Robot without Wheel Sensor"](https://www.youtube.com/watch?v=eLpIY7Tf4Vs),  
+ - ["Balance Robot **without Wheel Sensor**"](https://www.youtube.com/watch?v=eLpIY7Tf4Vs),  
  - ["PIDDYBOT"](https://www.youtube.com/watch?v=S9BQsCDw53s),  
  - ["Eddie the balance bot"](https://www.youtube.com/watch?v=XQCCbod4Lm4) oder bei diesem  
  - ["Balancing Bot"](https://www.youtube.com/watch?v=VOS6JBykmW0)
