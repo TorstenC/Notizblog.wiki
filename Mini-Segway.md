@@ -2,7 +2,7 @@ Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/
 
 **Bauteile und Preise:**
 
-* Schrittmotoren ([zwei Stück unter 50 ct](http://www.aliexpress.com/snapshot/6710026782.html))
+* Schrittmotoren: Diese ([zwei Stück unter 50 ct](http://www.aliexpress.com/snapshot/6710026782.html)) sind vermutlich vergleichbar [zu diesen](http://www.alibaba.com/product-detail/S06PM-dc-stepper-motor-for-camera_60165719282.html) und haben damit ein zu geringes Drehmoment ('Holding Torque 1.2 g.cm'). Also: Weiter suchen, oder untersetzen.
 * L293 Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
 * [Rhino 610mAh 3S 11.1v 20C Lipoly Pack für 500ct](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=7308) incl. Versand
