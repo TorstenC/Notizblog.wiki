@@ -1,7 +1,8 @@
 Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/368640?goto=4159649#4159649)"
 
 **Bauteile und Preise:**
-* Schrittmotoren: Gesucht sind Stepper wie [dieser, also mit 3mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))  
+* Schrittmotoren:  
+Gesucht sind Stepper wie [dieser, also mit 3mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))  
 Angesetzter Preis: [180ct für zwei Stepper, vielleicht diese](http://www.aliexpress.com/item/-/1987383551.html)?
 * L293 Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
