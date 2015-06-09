@@ -1,7 +1,6 @@
 Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/368640?goto=4159649#4159649)"
 
 **Bauteile und Preise:**
-
 * Schrittmotoren: Diese ([zwei Stück unter 50 ct](http://www.aliexpress.com/snapshot/6710026782.html)) sind vermutlich vergleichbar [zu diesen](http://www.alibaba.com/product-detail/S06PM-dc-stepper-motor-for-camera_60165719282.html) und haben damit ein zu geringes Drehmoment ('Holding Torque 1.2 g.cm').  
 Also: Weiter suchen, oder untersetzen.
 * L293 Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
@@ -11,12 +10,14 @@ Also: Weiter suchen, oder untersetzen.
 * 16mm-Räder [(zwei Stück für 60ct)](http://www.aliexpress.com/snapshot/6717312652.html)
 * [PCB für 180ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html) (12 PCBs für $14.90 + Registered Air Mail $6.43)
 
-BOM-Zwischenstand: 50 + 60 + 150 + 130 + 60 + 180 = **630ct** (11,30€ incl. Akku)
+BOM-Zwischenstand: 50 + 60 + 150 + 130 + 60 + 180 = **630ct** (11,30€ incl. Akku)  
+Die Motoren werden voraussichtlich noch teurer und es kommen noch 'Hühnerfutter', Steckverbinder usw. dazu.
 
 ![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
 Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye catcher_.
 
 **Andere Bauteile Zum Vergleich:**
+* Die ursprünglich geplanten [Zeiger-Module](Zeiger-Module) als Motoren haben - verglichen zum Preis von über 2€ - ein geringes Drehmoment von etwa 1mNm
 * Bei **Bürstenmotoren** benötigt man gegenüber Schrittmotoren einen Rad-Sensor oder eine andere Art der Positionsbestimmung, sonst rollt der Segway irgendwann langsam weg, **Stichwort "self balancing robot"**, wie hier bei dem  
  - ["Balance Robot **without Wheel Sensor**"](https://www.youtube.com/watch?v=eLpIY7Tf4Vs),  
  - ["PIDDYBOT"](https://www.youtube.com/watch?v=S9BQsCDw53s),  
