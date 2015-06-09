@@ -1,7 +1,8 @@
 Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/368640?goto=4159649#4159649)"
 
 **Bauteile und Preise:**
-* Schrittmotoren: Gesucht sind Stepper wie [dieser, also mit 3mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))
+* Schrittmotoren: Gesucht sind Stepper wie [dieser, also mit 3mNm oder mehr](http://www.nidec-sankyo.co.jp/english/product/motor/msdp.html) ([Umrechner](http://www.numberfactory.com/nf_torque.html))  
+Angesetzter Preis: [180ct für zwei Stepper, vielleicht diese](http://www.aliexpress.com/item/-/1987383551.html)?
 * L293 Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
 * [Rhino 610mAh 3S 11.1v 20C Lipoly Pack für 500ct](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=7308) incl. Versand
@@ -9,8 +10,8 @@ Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/
 * 16mm-Räder [(zwei Stück für 60ct)](http://www.aliexpress.com/snapshot/6717312652.html)
 * [PCB für 180ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html) (12 PCBs für $14.90 + Registered Air Mail $6.43)
 
-BOM-Zwischenstand: 60 + 150 + 130 + 60 + 180 = **580ct** (10,80€ incl. Akku)  
-Es kommen noch Motoren, 'Hühnerfutter', Steckverbinder usw. dazu.
+BOM-Zwischenstand: 60 + 150 + 130 + 60 + 180 + 180 = **760ct** (12,60€ incl. Akku)  
+Es kommen noch 'Hühnerfutter', Steckverbinder usw. dazu.
 
 ![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
 Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye catcher_.
