@@ -6,3 +6,9 @@
 * [PCB ca. 220ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html)
 
 BOM-Zwischenstand: 50 + 23 + 150 + 220 = 443ct (943ct incl. Akku)
+
+![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
+Dieses Bild hat natürlich nichts mit dem Projekt zu tun. Der Mini Segway wird vom Aussehen eher dem ["VertiBOT"](https://www.youtube.com/watch?t=14&v=A5KtT4GVpx8) ähneln.
+
+**Andere Bauteile Zum Vergleich**:
+* Bürstenmotor [ab 75ct](http://www.aliexpress.com/item/-/32348004301.html), also 150ct pro Motor
