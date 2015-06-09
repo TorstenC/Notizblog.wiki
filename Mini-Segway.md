@@ -5,4 +5,4 @@
 * [Rhino 610mAh 3S 11.1v 20C Lipoly Pack für 500ct](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=7308)
 * [PCB ca. 220ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html)
 
-BOM-Zwischenstand: 50 + 23 + 150 + 500 + 220 = 943
+BOM-Zwischenstand: 50 + 23 + 150 + 220 = 443ct (943ct incl. Akku)
