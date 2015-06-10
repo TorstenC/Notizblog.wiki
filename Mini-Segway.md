@@ -3,14 +3,15 @@ Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/
 **Bauteile und Preise:**
 * [Nidec-Stepper](http://www.nidec-sankyo.co.jp/english/product/motor/stm.html) mit 15mm Durchmesser haben ein Drehmoment von ca. 1mNm (Haltemoment 3mNm aufwärts, [Umrechner](http://www.numberfactory.com/nf_torque.html)) und kosten etwa 230ct für zwei Stepper, z.B. [1](http://www.aliexpress.com/item/-/1987383551.html), [2](http://www.aliexpress.com/item/-/32328580054.html), [3](http://www.aliexpress.com/item/-/32263346061.html), [4](http://www.aliexpress.com/item/-/1609183272.html), [5](http://www.aliexpress.com/item/-/1783791859.html)
 * Solche [2€-Zeiger-Module](Zeiger-Module) als Motoren haben ebenfalls ein Drehmoment von etwa 1mNm. Vielleicht hält der Akku damit länger. Sie sind also eine Alternative für 170ct Aufpreis.
-* L293D Doppel-H-Brücke (DIL, [zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
+* L293D Doppel-H-Brücke ([zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * [20mm-Reifen für 30ct](http://www.aliexpress.com/item/-/32210727457.html), also 60ct pro Segway
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
+* [NRF24L01+ für 50ct](http://www.aliexpress.com/snapshot/6269895439.html) zur Fernsteuerung des 'Segway-Roboters'
 * [Rhino 610mAh 3S 11.1v 20C Lipoly Pack für 500ct](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=7308) incl. Versand
 * STM32F103C8T6 MCU für ca. 130ct, [siehe Übersicht](Mikrocontroller)
-* [PCB für 180ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html) (12 PCBs für $14.90 + Registered Air Mail $6.43)
+* [PCB für 180ct](http://imall.iteadstudio.com/open-pcb/pcb-prototyping/im120418002.html) (12 PCBs für $14.90 + $6.43 für 'Registered Air Mail'): Ob ein 50cm²-Nutzen für ein 'PCB-3D-Puzzle' ausreicht, ist noch unklar. Das große DIL-Gehäuse des L293D soll stirnseitig am PCB-Rand verlötet werden, damit er wie ein 'Stoßfänger' aussieht. 
 
-BOM-Zwischenstand: 230 + 60 + 150 + 130 + 60 + 180 = **810ct** (13,10€ incl. Akku)  
+BOM-Zwischenstand: 230 + 60 + 150 + 130 + 60 + 50 + 180 = **860ct** (13,60€ incl. Akku)  
 Es kommen noch 'Hühnerfutter', Steckverbinder usw. dazu.
 
 ![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
