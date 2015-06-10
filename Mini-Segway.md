@@ -16,7 +16,7 @@ BOM-Zwischenstand: 230 + 60 + 150 + 130 + 60 + 50 + 180 = **860ct** (13,60€ in
 Es kommen noch 'Hühnerfutter', Steckverbinder usw. dazu.
 
 ![](https://notizblog.files.wordpress.com/2015/06/mini-segway.jpg)  
-Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye catcher_.
+Frank M. (ukw) fragte: ["Oder meinst Du ein Lego-Männchen, was das Ding selbstständig fahren soll?"](https://www.mikrocontroller.net/topic/368640?goto=4159649#4158753). Dieses Bild hat natürlich nichts mit dem Projekt zu tun und ist nur ein _eye catcher_. Gesteuert wird der Segway über ein Funk-Modul.
 
 **Andere Bauteile Zum Vergleich:**
 * Diese extrem billigen [Stepper aus Autofokus-Objektiven](http://www.aliexpress.com/snapshot/6710026782.html) (vergleichbar [zu diesen](http://www.alibaba.com/product-detail/S06PM-dc-stepper-motor-for-camera_60165719282.html)) haben ein noch geringes Drehmoment (Holding Torque = 1.2g.cm = 0,1mNm).
