@@ -2,7 +2,7 @@ Siehe auch Thread: "[Mini-Segway-Roboter](https://www.mikrocontroller.net/topic/
 
 **Bauteile und Preise:**
 * [Nidec-Stepper](http://www.nidec-sankyo.co.jp/english/product/motor/stm.html) mit 15mm Durchmesser haben ein Drehmoment von ca. 1mNm (Haltemoment 3mNm aufwärts, [Umrechner](http://www.numberfactory.com/nf_torque.html)) und kosten etwa 230ct für zwei Stepper, z.B. [1](http://www.aliexpress.com/item/-/1987383551.html), [2](http://www.aliexpress.com/item/-/32328580054.html), [3](http://www.aliexpress.com/item/-/32263346061.html), [4](http://www.aliexpress.com/item/-/1609183272.html), [5](http://www.aliexpress.com/item/-/1783791859.html)
-* Solche [2€-Zeiger-Module](Zeiger-Module) als Motoren haben ebenfalls ein Drehmoment von etwa 1mNm. Vielleicht haben sie einen besseren Wirkungsgrad und der Akku hält damit länger. Sie sind also eine Alternative für 170ct Aufpreis.
+* Solche [2€-Zeiger-Module](Zeiger-Module) als Motoren haben ebenfalls ein Drehmoment von etwa 1mNm. Vielleicht hält der Akku damit länger. Sie sind also eine Alternative für 170ct Aufpreis.
 * L293D Doppel-H-Brücke (DIL, [zwei Stück für 60 Cent](http://www.aliexpress.com/snapshot/6716980675.html)): [Datenblatt](http://www.ti.com/lit/ds/symlink/l293.pdf)
 * [20mm-Reifen für 30ct](http://www.aliexpress.com/item/-/32210727457.html), also 60ct pro Segway
 * 6-DOF-IMU [GY-521 MPU-6050 für 150ct](http://www.aliexpress.com/snapshot/6717016347.html)
