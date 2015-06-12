@@ -1,9 +1,9 @@
 # Inhalt
-* [Einleitung](/Tesla-Trafo-1#einleitung)  
+* [Einleitung](Tesla-Trafo-1#einleitung)  
 Historie, wie und warum ist dieses Projekt entstanden?
-* [Konzept](/Tesla-Trafo-1#konzept)  
+* [Konzept](Tesla-Trafo-1#konzept)  
 Durch welche Merkmale wird dieses Tesla-Trafo-Projekt geprägt?
-* [Elektronik](/Tesla-Trafo-1#elektronik)  
+* [Elektronik](Tesla-Trafo-1#elektronik)  
 Ansteuerung der Primärspule
 
 # Einleitung
