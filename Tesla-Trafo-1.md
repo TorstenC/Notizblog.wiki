@@ -6,12 +6,12 @@ Weil ich mich gerade mit einem WLAN-Funk-Dimmer-Projekt beschäftige, hatte ich 
 
 Mangels einer solchen Gasflasche (s.o.) habe ich mich für [Polyethylenterephthalat (PET)](http://www.plastic-products.com/part12.htm) entschieden, denn es hat eine sehr hohe [Durchschlagsfestigkeit](http://de.wikipedia.org/wiki/Durchschlagsfestigkeit).
 
-Um trotz geringer Baugröße ein Überschlag von der Sekundär- auf die Primär-Spule zu vermeiden, steckt die Sekundär-Spule zur Hälfte in einem PET-Rohr mit 20mm Wandstärke.
+Um Lichtbogen-Überschläge von der Sekundär- auf die Primär-Spule trotz geringer Baugröße zu vermeiden, steckt die Sekundär-Spule zur Hälfte in einem PET-Rohr mit 20mm Wandstärke.
 
 Um die Anzahl der Windungen auf der Sekundär-Seite zu erhöhen, wird 0,1mm-Draht verwendet, in mehreren Lagen gewickelt und die Wicklungen parallel geschaltet. Das hat zwei Vorteile:
 
 1. Bei dem sonst üblichen 0,3mm-Draht liegt die Grenzfrequenz aufgrund des [Skin-Effekts](http://de.wikipedia.org/wiki/Skin-Effekt) bei ca. 200KHz. Mit den 0,1mm-Wicklungen wären sogar 1,8MHz möglich, falls der verwendete Halbleiter so schnell schalten kann.
 
-2. Falls sich heraus stellen sollte, dass der Kupfer-Querschnitt zu gering ist, muss kein neuer Draht besorgt und keine neue Spule gewickelt werden. Es wird einfach eine neue Wicklung aufgetragen.
+2. Falls sich heraus stellen sollte, dass der Kupfer-Querschnitt zu gering ist, muss kein neuer Draht-Querschnitt besorgt und keine neue Spule gewickelt werden. Es wird einfach eine neue Wicklung mit 0,1mm-Draht aufgetragen und parallel zu den anderen geschaltet.
 
 To be continued ...
