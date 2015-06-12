@@ -4,6 +4,8 @@ Damals arbeiteten wir mit einer Funkenstrecke und einer [Leidener Flasche](http:
 
 Weil ich mich gerade mit einem WLAN-Funk-Dimmer-Projekt beschäftige, hatte ich zufällig und günstig aus China Hochspannungs-MOSFETs, 400V-Elkos und Brückengleichrichter in größeren Mengen zur Hand. Schnell war die Idee geboren, die Primär-Spule an einer H-Brücke aus der gleichgerichteten Netz-Spannung (230V) zu betreiben, ählich wie es [in dieser Anleitung bei instructables.com](http://www.instructables.com/id/Build-a-Musical-Tesla-Coil-like-a-Pro/step8/Step-6-%C3%A2-Building-the-%C3%A2Bridge%C3%A2-Switching-Circuit/) gezeigt wird.
 
+Auf diese Weise kann die Primärspule mit rund 640V Wechselspannung betrieben werden.
+
 Mangels einer solchen Gasflasche (s.o.) habe ich mich für [Polyethylenterephthalat (PET)](http://www.plastic-products.com/part12.htm) entschieden, denn es hat eine sehr hohe [Durchschlagsfestigkeit](http://de.wikipedia.org/wiki/Durchschlagsfestigkeit).
 
 Um Lichtbogen-Überschläge von der Sekundär- auf die Primär-Spule trotz geringer Baugröße zu vermeiden, steckt die Sekundär-Spule zur Hälfte in einem PET-Rohr mit 20mm Wandstärke.
