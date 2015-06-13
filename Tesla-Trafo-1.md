@@ -8,7 +8,7 @@ Durch welche Merkmale wird dieses Tesla-Trafo-Projekt geprägt?
 Ansteuerung der Primärspule
 
 # Einleitung
-Ein Schulfreund hatte vor vielen Jahren die Sekundär-Spule eines Tesla-Trafos auf eine leere Feuerzeug-Gasflasche aus Kunststoff gewickelt. In das Metall-Röhrchen (Ventil) steckte er eine Nadel. Das darauf gelegte 'Hakenkreuz' beschleunigte sich, und anhand des Sirenen-ähnlichen Tons haben wir **über 7000 U/min** ermittelt. Das hat unseren gemeinsamen Physiklehrer, Herrn Kaiser, damals (1985) in größtes Erstaunen versetzt, denn der sehr viel teurere und größere Tesla-Trafo aus dem Lehrmittel-Fundus der Schule brachte es maximal auf ca. 150 U/min.
+Min Schulfreund Jens hatte vor vielen Jahren die Sekundär-Spule eines Tesla-Trafos auf eine leere Feuerzeug-Gasflasche aus Kunststoff gewickelt. In das Metall-Röhrchen (Ventil) steckte er eine Nadel. Das darauf gelegte 'Hakenkreuz' beschleunigte sich, und anhand des Sirenen-ähnlichen Tons haben wir **über 7000 U/min** ermittelt. Das hat unseren gemeinsamen Physiklehrer, Herrn Kaiser, damals (1985) in größtes Erstaunen versetzt, denn der sehr viel teurere und größere Tesla-Trafo aus dem Lehrmittel-Fundus der Schule brachte es maximal auf ca. 150 U/min.
 
 Man muss dazu sagen, dass Ernst, der Vater meines Schulfreundes in einer HF-Härterei arbeitete und dort ein 10KV-Trafo im Sperrmüll landete. Dieser Trafo wurde für die Versorgung der Primärspule verwendet.
 
