@@ -36,7 +36,7 @@ Um möglichst viele Windungen auf der Sekundär-Seite zu ermöglichen, wird **0,
 
 2. Falls sich heraus stellen sollte, dass der Kupfer-Querschnitt zu gering ist, muss kein neuer Draht-Querschnitt besorgt und keine neue Spule gewickelt werden. Es wird einfach eine neue Wicklung mit 0,11mm-Draht aufgetragen und parallel zu den existierenden Wicklungs-Schichten geschaltet.
 
-[Der bestellte Draht für ca. 7,50€](http://www.aliexpress.com/snapshot/6697765266.html) reicht für sechs bis sieben Schichten á ca. 1850 Windungen.
+[Der bestellte Draht für ca. 7,50€](http://www.aliexpress.com/snapshot/6697765266.html) reicht für sechs bis sieben Schichten á ca. 1850 Windungen. Eventuell kommt noch [Angelsehne](http://www.aliexpress.com/snapshot/6716575358.html) dazwischen. Ob das nötig ist? Was meint Ihr?
 
 **Primär-Spule**
 
