@@ -49,4 +49,7 @@ Gemäß der [Teslatrafo-Berechnung (Raacke-Rechner) auf Jens' Homepage](http://w
 
 # Elektronik
 
+* Welche MOSFETs für 1MHz und 640V?
+* Wie versetzt man die H-Brücke in Resonanz?
+
 To be continued ...
