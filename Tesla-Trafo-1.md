@@ -13,7 +13,7 @@ Man muss dazu sagen, dass der Vater meines Schulfreundes in einer HF-Härterei a
 
 Damals arbeiteten wir mit einer Funkenstrecke und einer [Leidener Flasche](http://de.wikipedia.org/wiki/Leidener_Flasche). **Moderne Tesla Transformatoren arbeiten mit Halbleitern.** Sie sind kleiner und das laute Geräusch der Funkenstrecke wird dadurch vermieden.
 
-Weil ich mich gerade mit einem WLAN-Funk-Dimmer-Projekt beschäftige, hatte ich zufällig und günstig aus China Hochspannungs-MOSFETs, 400V-Elkos und Brückengleichrichter in größeren Mengen zur Hand. Schnell war die Idee geboren, die Primär-Spule an einer H-Brücke aus der gleichgerichteten Netz-Spannung (230V) zu betreiben, ählich wie es [in dieser Anleitung bei instructables.com](http://www.instructables.com/id/Build-a-Musical-Tesla-Coil-like-a-Pro/step8/Step-6-%C3%A2-Building-the-%C3%A2Bridge%C3%A2-Switching-Circuit/) gezeigt wird.
+Weil ich mich gerade mit einem [WLAN-Funk-Dimmer-Projekt](https://www.mikrocontroller.net/topic/356863) beschäftige, hatte ich zufällig und günstig aus China Hochspannungs-MOSFETs, 400V-Elkos und Brückengleichrichter in größeren Mengen zur Hand. Schnell war die Idee geboren, die Primär-Spule an einer H-Brücke aus der gleichgerichteten Netz-Spannung (230V) zu betreiben, ählich wie es [in dieser Anleitung bei instructables.com](http://www.instructables.com/id/Build-a-Musical-Tesla-Coil-like-a-Pro/step8/Step-6-%C3%A2-Building-the-%C3%A2Bridge%C3%A2-Switching-Circuit/) gezeigt wird.
 
 # Konzept
 
