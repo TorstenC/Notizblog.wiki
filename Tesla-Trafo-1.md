@@ -26,7 +26,7 @@ Um Lichtbogen-Überschläge von der Sekundär- auf die Primär-Spule trotz gerin
 
 Bei der [TECHNOPLAST V.TRESKOW GMBH](http://www.technoplast-onlineshop.de/epages/62306111.sf/de_DE/?ObjectPath=/Shops/62306111/Categories/Angebote_Kunststoff_Halbzeuge) gibt es die passenden Kunststoff-Teile:
 * Grundplatte
-* Primärspule: Rohr mit 20mm Wandstärke, Außen-Ø: 70mm, Länge: 150mm (300mm halbiert), wahlweise ['falch', 'vertikal' oder mit 45° Wicklungswinkel](http://www.raacke.de/index.html?teslaform.html)
+* Primärspule: Rohr mit 20mm Wandstärke, 70mmØ, Länge: 150mm (300mm halbiert), wahlweise ['falch', 'vertikal' oder mit 45° Wicklungswinkel](http://www.raacke.de/index.html?teslaform.html)
 * Sekundärspule: 25mmØ, 300mm lang.
 
 **Sekundär-Spule**
