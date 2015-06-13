@@ -41,7 +41,7 @@ Um möglichst viele Windungen auf der Sekundär-Seite zu ermöglichen, wird **0,
 
 **Primär-Spule**
 
-Bei "[Frag Jan zuerst](http://www.askjanfirst.de/dindex.htm)" gibt es passende HF-Litze für die Primär-Spule .
+Bei "[Frag Jan zuerst](http://www.askjanfirst.de/dindex.htm)" gibt es passende HF-Litze für die Primär-Spule ([Datemblatt](http://www.pack-feindraehte.de/de/produkte/hochfrequenzlitzen/litzentabelle.pdf)).
 
 Die "AF8933" hat 105 x 0,10mmØ, also 0,84mm². Beim Übersetzungs-Verältnis von 1800:10=180:1 bedeutet das: _Zwei_ solcher HF-Litzen parallel auf der Primär-Spule entsprechen etwa _einer_ Schicht auf der Sekundär-Spule.
 
