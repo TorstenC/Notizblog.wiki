@@ -50,6 +50,10 @@ Gemäß der [Teslatrafo-Berechnung (Raacke-Rechner) auf Jens' Homepage](http://w
 # Elektronik
 
 * Welche MOSFETs für 1MHz und 640V?
-* Wie versetzt man die H-Brücke in Resonanz?
+* Wie versetzt man eine H-Brücke in Resonanz?
 
+**Links**
+
+* http://www.gtl.teslathon.de/folien.htm
+* [Oder doch lieber mit einer Röhre?](http://www.b-kainka.de/bastel102.htm)
 To be continued ...
