@@ -1,6 +1,7 @@
 #Motoren#
 
 #Steuerungen#
+* MC33926: [Dual H-bridge Modul](https://www.pololu.com/product/1213), [ICs ab 2€](http://www.aliexpress.com/wholesale?shipCountry=DE&SearchText=MC33926&isFreeShip=y&SortType=price_asc&isUnitPrice=y)
 
 #Erläuterungen#
 * [Animation mit MicroSteps](http://de.nanotec.com/support/tutorials/schrittmotor-und-bldc-motoren-animation/)
