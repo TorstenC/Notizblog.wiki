@@ -1,4 +1,7 @@
 **Auf den Spuren von [Nikola Tesla](http://de.wikipedia.org/wiki/Nikola_Tesla) († 7.1.43)**
+
+[Die DRSSTC stellt die Krönung der Teslaspulen dar.](http://www.lessinger.net/_/MINI-DRSSTC.html)
+
 # Inhalt
 * [Einleitung](Tesla-Trafo-1#einleitung)  
 Historie, wie und warum ist dieses Projekt entstanden?
