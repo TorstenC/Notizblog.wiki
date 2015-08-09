@@ -6,6 +6,7 @@ Diese Liste ist, damit ich bei der nächsten Bestellung nix vergesse, oder um an
 | Anz | Nr     | Bezeichnung             | Kommentar
 |----:|:------:|:------------------------|:--
 |   3 | 350730 | Netzteil 7,5 V-/180 mA  | für 5V und 3,3V
+|   3 | 721066 | Thermo-Drucker          | für Akku-Lader
 
 ### Reichelt
 | Anz | Nr              | Bezeichnung             | Kommentar
