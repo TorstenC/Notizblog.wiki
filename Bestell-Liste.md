@@ -1,6 +1,7 @@
 Diese Liste ist, damit ich bei der nächsten Bestellung nix vergesse, oder um anzuzeigen, dass ich bald bestelle. Wer mitbestellen will (Raum BS/GF/WOB/PE), kann sich gern melden. Egal wo, ich brauche noch …
 
 * 9V-Batterie-Clips (z.B. Reichelt "CLIP HQ9V-T", …)
+* IC-Sockel-Leisten und Stifte
 
 ### Pollin
 | Anz | Nr     | Bezeichnung             | Kommentar
