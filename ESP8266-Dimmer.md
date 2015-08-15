@@ -6,6 +6,8 @@ Lösungen, um mit dem ESP8266 einen Pin umzuschalten, sind trivial und haufenwei
 
 ### MQTT Protokoll
 
-Als bestes Protokoll für den ESP8266 hat sich in der Diskussion MQTT heraus kristallisiert. Peter Scargill hat offenbar einen [MQTT-Broker auf dem ESP8266](https://bitbucket.org/scargill/hackitt_mqtt) implementiert, siehe auch "[Home Control 2015](http://tech.scargill.net/home-control-2015/)".
+Als bestes Protokoll für den ESP8266 hat sich in der Diskussion MQTT heraus kristallisiert. MQTT-Broker auf dem ESP8266:
+* https://github.com/tuanpmt/esp_mqtt
+* https://bitbucket.org/scargill/hackitt_mqtt (Peter Scargill ), siehe auch "[Home Control 2015](http://tech.scargill.net/home-control-2015/)".
 
 Eine Alternative dazu ist [Mosquitto (auch ein MQTT broker) auf einem Raspberry Pi](http://jpmens.net/2013/09/01/installing-mosquitto-on-a-raspberry-pi/). 
