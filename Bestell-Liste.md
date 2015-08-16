@@ -18,5 +18,5 @@ Diese Liste ist, damit ich bei der nächsten Bestellung nix vergesse, oder um an
 ### Mouser
 | Anz | Nr              | Bezeichnung             | Kommentar
 |----:|:---------------:|:------------------------|:--
-|   0 |                 |                         | erstmal nix spezielles
+|   ? | AS5601          |  Rotary Sensor [PDF](http://ams.com/eng/content/download/659003/1738497/343455) | Magnete dazu suchen
 
