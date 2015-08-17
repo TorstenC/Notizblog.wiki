@@ -19,4 +19,4 @@ Diese Liste ist, damit ich bei der nächsten Bestellung nix vergesse, oder um an
 | Anz | Nr              | Bezeichnung             | Kommentar
 |----:|:---------------:|:------------------------|:--
 |   ? | AS5601          |  Rotary Sensor [PDF](http://ams.com/eng/content/download/659003/1738497/343455) | Magnete dazu suchen
-
+|   2 | ?               |  CPLDs TSOP             | …
