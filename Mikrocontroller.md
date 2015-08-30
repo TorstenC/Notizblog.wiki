@@ -20,6 +20,6 @@ und '[STM8 DevBoard für 1.30$?](https://www.mikrocontroller.net/topic/369075)'
 | [STM32F030F4P6](STM32F030F4P6) | 20  | 13/15 |  ab 47ct | 4K |  |
 | [STM32F030C8T6](STM32FxxxC8T6) | 48  | 37/39 | ab 75ct | 8K |  |
 | [STM32F103C8T6](STM32FxxxC8T6) | 48  | 35/37 | ab 130ct | 20K | CAN, USB FS |
-| STM32F103R8T6 | 64  | _ | ab 147ct | _ | _ |
-| STM32F103V8T6 | 100 | _ | ab 163ct | _ | 2xDAC, FSMC |
-| STM32F103ZET6 | 144 | _ | ab 227ct | _ | 2xDAC, FSMC |  
+| STM32F103R8T6 | 64  | _ | ab 147ct | 20K | _ |
+| STM32F103V8T6 | 100 | _ | ab 163ct | 20K | 2xDAC, FSMC |
+| STM32F103ZET6 | 144 | _ | ab 227ct | 64K | 2xDAC, FSMC |  
