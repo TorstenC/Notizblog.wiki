@@ -1,0 +1,3 @@
+=== RHMesh ===
+This class (in the interests of simple implemtenation and low memory use) does not have message queueing. Message transmission failures can have a severe impact on network performance. If you need high performance mesh networking under all conditions consider XBee or similar.
+[http://www.airspayce.com/mikem/arduino/RadioHead/classRHMesh.html#details RHMesh]
