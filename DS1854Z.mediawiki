@@ -1,0 +1,5 @@
+= Unlock =
+* Thread [https://www.mikrocontroller.net/topic/360631 Rigol DS1054Z HACK]
+
+= SCPI =
+* NI-VISA Treiber [http://www.ni.com/nisearch/app/main/p/bot/no/ap/tech//lang/de/pg/1/sn/catnav:du,n8:3.25.123.1640,ssnav:ndr/ herunterladen] ([http://www.ni.com/downloads/drivers/d/ Seite darüber)]
