@@ -10,4 +10,4 @@
 
 # FS20
 * FS20 siehe z.B. Thread "[Raspberry Pi mit RFM69 und FS20](https://www.mikrocontroller.net/topic/369204)"
-* [FS20.c](https://www.mikrocontroller.net/attachment/highlight/62605)
+* [FS20.c](https://www.mikrocontroller.net/attachment/highlight/62605), das gesamte [FS20-Repository](https://gitlab.brokenpipe.de/ethersex-projects/popust/tree/master/fs20) scheint hier zu sein.
