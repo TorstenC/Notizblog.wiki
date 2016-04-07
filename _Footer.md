@@ -1,2 +1,1 @@
-Torstens [Notizblog-Wiki](Home) - Das µC- und Elektronik-Wiki zu meinem [Notizblog](https://notizblog.wordpress.com/).   
-Bei Interesse überführe ich diese Inhalte in das [mikrocontroller.net-Wiki](https://www.mikrocontroller.net/articles/Hauptseite).
+Torstens [Notizblog-Wiki](Home) - Das µC- Elektronik- und Physik-Wiki zu meinem [Notizblog](https://notizblog.wordpress.com/).
