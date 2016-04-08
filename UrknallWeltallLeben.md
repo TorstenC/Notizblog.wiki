@@ -1,4 +1,4 @@
-cut&paste: ⬤⚫❶❷❸❹❺❻❼❽❾ „” ½ ¼ ¾ ⅓ ⅔ ← · → ⇒ ➜ ϵ ℂ ℍ ℝ ∞ ≈ ≙ ≠ ≤ ≥ Ω ±
+cut&paste: ▶⬤⚫❶❷❸❹❺❻❼❽❾ „” ½ ¼ ¾ ⅓ ⅔ ← · → ⇒ ➜ ϵ ℂ ℍ ℝ ∞ ≈ ≙ ≠ ≤ ≥ Ω ±
 
 Emos:
 * http://www.austria-forum.info/images/smilies/facepalm.gif
