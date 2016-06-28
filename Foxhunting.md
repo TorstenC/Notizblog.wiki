@@ -1,0 +1,1 @@
+Kreuzdipol mit zwei Elementlängen aus 2mm Federstahldraht, nach Optimierung 90 cm und 105 cm, [siehe Bauanleitung](http://www.mobilfuchsjagd.de/Technik/Peilantennen.pdf#16)
