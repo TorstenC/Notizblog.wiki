@@ -7,8 +7,12 @@
 * Verteilung auf mehrere Sticks: 2510CGLF (1: 2,58€)
 
 ## Antennen-Umschaltung
-* Ein „SKY13416-485LF“ (SP6T, ~50ct bei Mouser)
-* Mehrere „AS213-92LF“ (SPDT, je ~50ct bei Mouser)
+* Ein SP6T:<br>
+  „SKY13416-485LF“ (~50ct bei Mouser) oder<br>
+  „MASW-000105“
+* Mehrere SPDT:<br>
+  „AS213-92LF“ (SC-70-6, je ~50ct bei Mouser) oder<br>
+  „MASWSS0179“ (SOT-23-6)
 * „It is better to use a reflective switch“, <br>
   siehe http://wiki.spench.net/wiki/SDRDF 
 * Optional LNA z.B. BGA2866 ~23dB oder BF 998 (~50ct bei Mouser)?
