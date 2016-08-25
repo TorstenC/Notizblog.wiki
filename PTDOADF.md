@@ -1,4 +1,10 @@
 # Pseudo- Time-Differential-Of-Arrival Direction-Finding
+## Kohärenter Takt
+* Si535x ClockBuilder™ Utility<br>
+  http://www.silabs.com/products/clocksoscillators/Pages/ClockBuilderStart.aspx
+* Used Morion Double oven ultra precision OCXO MV89A 10MHz +12V<br>
+  http://www.ebay.de/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_nkw=OCXO+MV89A&LH_PrefLoc=2&_sop=15
+
 ## Antennen-Umschaltung
 * Ein „SKY13416-485LF“ (SP6T, ~50ct bei Mouser)
 * Mehrere „AS213-92LF“ (SPDT, je ~50ct bei Mouser)
