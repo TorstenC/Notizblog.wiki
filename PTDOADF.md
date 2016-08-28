@@ -15,7 +15,7 @@
   „SKY13416-485LF“ (~50ct bei Mouser) oder „MASW-000105“
 * Mehrere SPDT:<br>
   „AS213-92LF“ (SC-70-6, je ~50ct bei Mouser) oder<br>
-  „MASWSS0179“ (SOT-23-6)
+  „AS169-73“ (3V≤U_HIGH≤5V, 0V≤U_LOW≤0.2V) kein „MASWSS0179“ (SOT-23-6)
 * Klären: „It is better to use a reflective switch“, <br>
   siehe http://wiki.spench.net/wiki/SDRDF 
 * Optional LNA z.B. BGA2866 ~23dB oder BF 998 (~50ct bei Mouser)?
