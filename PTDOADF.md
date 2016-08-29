@@ -6,7 +6,8 @@
 * Gebrauchter "Morion Double oven OCXO MV89A 10MHz +12V" ([Ebay](http://www.ebay.de/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_nkw=OCXO+MV89A&LH_PrefLoc=2&_sop=15))<br>
 * Präzisions-12V: TL780-12
 * Sinus nach Rechteck z.B. TLV3502AID
-* Verteiung "lange LVDS-Leitung" über SN65LVDS104
+* STM32F030F4P6: 24MHz = 10 /5 * 12; 28,8MHz = 24MHz / 5 * 6
+* Verteilung "lange LVDS-Leitung" über SN65LVDS104
 * Verteilung "kurz auf max. 9 Sticks" über 2510CGLF (1: 2,58€)
 * LVDS RX/TX über USB-Kabel: FIN1027 und FIN1027 (auch preiswert bei AliExpress)
 
