@@ -1,1 +1,1 @@
-Torstens [Notizblog-Wiki](Home) - Das µC- Elektronik- und Physik-Wiki zu meinem [Notizblog](https://notizblog.wordpress.com/).
+Torstens [Notizblog-Wiki](Home) - Das µC- Elektronik- und Physik-Wiki zu meinem [Notizblog](https://notizplog.wordpress.com/).
