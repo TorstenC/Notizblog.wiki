@@ -4,7 +4,7 @@ Es gibt fertige Geräte, teilweise aus dem Betriebsfunk, die mit sog. Codeplugs 
 
 Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine Umgestaltung durch Hobbybastler.
 # Digitale Sprache auf Kurzwelle
-Es gibt zwar bereits Ansätze wie **FreeDV**, **D-Star** und **C4FM** ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktions-Ideen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
+Es gibt zwar bereits Ansätze wie **FreeDV**, **D-Star** und **C4FM** ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, mit einfachen Mitteln bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktions-Ideen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
 Vorzugsweise sollte man dabei die [bestehenden Ansätze](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze) erweitern und versuchen, dazu abwärtskompatibel bleiben.
 
