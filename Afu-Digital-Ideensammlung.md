@@ -18,13 +18,13 @@ Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, da
 **Digitale Sprache mit 2,7 kHz Bandbreite** und guter Sprachqualität sind eine interessante Herausforderung; der [➜Codec2](https://de.wikipedia.org/wiki/Codec2) z.B. erscheint geeignet, denn er kennt Bitraten von 1.200 bis 3.200 Bit/s.
 
 ## Relais
-SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel/gleichzeitig auf mehreren Kanälen vermitteln. Ein [➜HackRF One](https://greatscottgadgets.com/hackrf/) würde beide Bänder (10m und 15m) abdecken, ein **Red Pitaya** ([➜Forum](http://forum.cq-nrw.de/viewforum.php?f=5)) sogar den gesammten Bereich von 10m bis 160m. Vorausgesetzt, die BNetzA erteilt dazu die Genehmigung.
+SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel / gleichzeitig auf mehreren Kanälen vermitteln. Ein [➜HackRF One](https://greatscottgadgets.com/hackrf/) würde beide Bänder (10m und 15m) abdecken, ein **Red Pitaya** ([➜Forum](http://forum.cq-nrw.de/viewforum.php?f=5)) sogar den gesammten Bereich von 10m bis 160m. Vorausgesetzt, die BNetzA erteilt dazu die Genehmigung.
 
 ## Bestehende Ansätze
 ### FreeDV
 **FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/), [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification) und [➜funkamateur.de Nachrichtenarchiv vom 2013-03-20](http://www.funkamateur.de/nachrichtendetails/items/DV_KW1303.html)).
 
-Die Software ist offen, sodass eine Fortierung in ein 10..15m-Handfunkgerät möglich sein sollte.
+Die Software ist offen, sodass eine Portierung in ein 10..15m-Handfunkgerät möglich sein sollte.
 ## Frequenzbänder und Aktivitätszentren
 ### Quellen
 * [DARC Bandpläne](http://www.darc.de/der-club/referate/hf/bandplaene/):<br> 
