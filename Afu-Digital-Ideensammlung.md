@@ -4,7 +4,7 @@ Es gibt fertige Geräte, teilweise aus dem Betriebsfunk mit sog. Codeplugs konfi
 
 Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine Umgestaltung durch Hobbybastler.
 # Digitale Sprache auf Kurzwelle
-Es gibt zwar bereits Ansätze wie FreeDV und D-Star ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktionen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
+Es gibt zwar bereits Ansätze wie **FreeDV**, **D-Star** und **C4FM** ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktions-Ideen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
 Open-Source-Kandidaten als Basis für ein _„Proof-Of-Concept“_:
 * Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x)) mit AD9866 12-Bit 80-MSPS Breitband-Frontend
@@ -33,6 +33,10 @@ Laut [➜D-Star DL-Repeaterliste](http://www.a23-wertheim.de/downloads/d-star/re
 * 170. DF0WUN Bischofsgrün 29.22MHz
 * 183. DM0HMB Hamburg 29.29MHz
 
+Der [➜Icom IC-7100](http://www.icomeurope.com/index.php?option=com_content&view=article&id=260&catid=20&Itemid=77) unterstützt D-Star auf allen KW-Amateurfunkbändern.
+
+### C4FM
+Z.B. der [➜Yaesu FT-991](http://www.wimo.de/yaesu-ft-991-transceiver_d.html) unterstützt C4FM auch von 1,8 .. 54MHz
 ## Frequenzbänder und Aktivitätszentren
 ### Quellen
 * [DARC Bandpläne](http://www.darc.de/der-club/referate/hf/bandplaene/):<br> 
