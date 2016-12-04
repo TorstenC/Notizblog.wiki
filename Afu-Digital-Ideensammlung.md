@@ -4,7 +4,7 @@ Es gibt fertige Geräte, teilweise aus dem Betriebsfunk mit sog. Codeplugs konfi
 
 Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine Umgestaltung durch Hobbybastler.
 # Digitale Sprache auf Kurzwelle
-Die niedrigen Frequenzen unter 30MHz erlauben es Hobbybastlern, neue Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
+Es gibt bereits Ansätze wie FreeDV und D-Star ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, ganz neue und bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
 Kandidaten für eine Hardware-Basis:
 * Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x))
@@ -54,4 +54,4 @@ Laut [➜D-Star DL-Repeaterliste](http://www.a23-wertheim.de/downloads/d-star/re
 * 29,2-29,3 MHz: Alle Sendearten, Digimode, automatische digitale Stationen
 
 ***
-[➜Link zum Thread auf Amateurfunk-Forum.de](http://forum.db3om.de/ftopic25358.html)
+Link zum Thread [➜Digitale Sprache auf Kurzwelle 21180/28330kHz oder …](http://forum.db3om.de/ftopic25358.html) im Amateurfunk-Forum.de.
