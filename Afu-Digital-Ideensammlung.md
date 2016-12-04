@@ -6,7 +6,7 @@ Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine
 # Digitale Sprache auf Kurzwelle
 Es gibt bereits Ansätze wie FreeDV und D-Star ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, ganz neue und bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
-Kandidaten für eine Hardware-Basis:
+Open-Source-Kandidaten als Basis für ein _„Proof-Of-Concept“_:
 * Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x))
 * Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm))
 * mcHF ([➜Homepage](https://www.amateurfunk-sulingen.de/mchf-projekt/), [➜Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15))
@@ -22,7 +22,7 @@ SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel / g
 
 ## Bestehende Ansätze
 ### FreeDV
-**FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/), [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification) und [➜funkamateur.de Nachrichtenarchiv vom 2013-03-20](http://www.funkamateur.de/nachrichtendetails/items/DV_KW1303.html)).
+… arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/), [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification) und [➜funkamateur.de Nachrichtenarchiv vom 2013-03-20](http://www.funkamateur.de/nachrichtendetails/items/DV_KW1303.html)).
 
 Die Software ist offen, sodass eine Portierung in ein 10..15m-Handfunkgerät möglich sein sollte.
 
