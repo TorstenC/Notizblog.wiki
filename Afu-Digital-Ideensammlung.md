@@ -1,6 +1,8 @@
 Mit "Afu Digital" ist hier Telefonie (digitale Sprache) mit zusätzlichen Daten (GPS, Rufzeichen, ...) gemeint.
 # DMR & co. (2m, 70cm)
 Es gibt fertige Geräte, teilweise aus dem Betriebsfunk mit sog. Codeplugs konfigurierbar. Rufzeichen werden nur für DMR-IDs angezeigt, die im Adressbuch des einzelnen Funkgeräts hinterlegt sind. Der Wertebereich der DMR-IDs erlaubt keine generische Regel, um DMR-ID und Rufzeichen aufeinander abzubilden (vgl. HamNet-Telefonnummern).
+
+Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine Umgestaltung durch Hobbybastler.
 # Digitale Sprache auf Kurzwelle
 Die niedrigen Frequenzen unter 30MHz erlauben es Hobbybastlern, neue Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
