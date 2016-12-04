@@ -2,14 +2,14 @@ Mit "Afu Digital" ist hier Telefonie (digitale Sprache) mit zusätzlichen Daten 
 # DMR & co. (2m, 70cm)
 Es gibt fertige Geräte, teilweise aus dem Betriebsfunk mit sog. Codeplugs konfigurierbar. Rufzeichen werden nur für DMR-IDs angezeigt, die im Adressbuch des einzelnen Funkgeräts hinterlegt sind. Der Wertebereich der DMR-IDs erlaubt keine generische Regel, um DMR-ID und Rufzeichen aufeinander abzubilden (vgl. HamNet-Telefonnummern).
 # Digitale Sprache auf Kurzwelle
-Die niedrigen Frequenzen unter 30MHz erlauben Neuentwicklungen von Amateurfunk-Transceivern (**S**oftware-**D**efined-**R**adio) z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern. Kandidaten für eine Hardware-Basis:
+Die niedrigen Frequenzen unter 30MHz erlauben es Hobbybastlern, neue Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
+Kandidaten für eine Hardware-Basis:
 * Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x))
 * Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm))
 * mcHF ([➜Homepage](https://www.amateurfunk-sulingen.de/mchf-projekt/), [➜Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15))
 
-
-Die Bänder 10m und 15m sind für Klasse E bis 100W PEP zugelassen.
+Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe eines CB-Handfunkgerätes** angestrebt werden, vorzugsweise mit 9,9W EIRP und tauglich für den KFZ-Einbau. Mit BEMFV-Anzeige sind die Bänder 10m und 15m auch für Klasse E sogar bis 100W PEP zugelassen.
 
 Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, das enspricht etwa der Bandbreite von dPMR/DMR446, es gibt also bereits geeignete Verfahren.
 
