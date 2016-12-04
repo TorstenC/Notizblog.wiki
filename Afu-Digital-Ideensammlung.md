@@ -9,28 +9,36 @@ Kandidaten für eine Hardware-Basis:
 * Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm))
 * mcHF ([➜Homepage](https://www.amateurfunk-sulingen.de/mchf-projekt/), [➜Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15))
 
-Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe eines CB-Handfunkgerätes** angestrebt werden, vorzugsweise mit 9,9W EIRP und tauglich für den KFZ-Einbau. Mit BEMFV-Anzeige sind die Bänder 10m und 15m auch für Klasse E sogar bis 100W PEP zugelassen.
+Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe eines 11m-CB-Handfunkgerätes** angestrebt werden, vorzugsweise mit 9,9W EIRP und tauglich für den KFZ-Einbau. Mit BEMFV-Anzeige sind die Bänder 10m und 15m für Klasse E bis 100W PEP zugelassen.
 
 Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, das enspricht etwa der Bandbreite von dPMR/DMR446, es gibt also bereits geeignete Verfahren.
 
 **Digitale Sprache mit 2,7 kHz Bandbreite** und guter Sprachqualität sind eine interessante Herausforderung; der [➜Codec2](https://de.wikipedia.org/wiki/Codec2) z.B. erscheint geeignet, denn er kennt Bitraten von 1.200 bis 3.200 Bit/s.
 
-**FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/) und [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification)).
-## 15m-Band (2,7kHz Bandbreite)
-* 21151-21450 kHz: Alle Sendearten<br>
- 21180 kHz: Aktivitätszentrum digitale Sprache
+## Relais
+SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel/gleichzeitig auf mehreren Kanälen vermitteln. Ein [➜HackRF One](https://greatscottgadgets.com/hackrf/) würde beide Bänder (10m und 15m) abdecken, ein **Red Pitaya** ([➜Forum](http://forum.cq-nrw.de/viewforum.php?f=5)) sogar den gesammten Bereich von 10m bis 160m. Vorausgesetzt, die BNetzA erteilt dazu die Genehmigung.
 
-## 10m-Band
-### 2,7kHz Bandbreite
-* 28,3-29,0 MHz: Alle Sendearten<br>
- 28330 kHz: Aktivitätszentrum digitale Sprache
+## Bestehende Ansätze
+### FreeDV
+**FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/), [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification) und [➜funkamateur.de Nachrichtenarchiv vom 2013-03-20](http://www.funkamateur.de/nachrichtendetails/items/DV_KW1303.html)).
 
-### 6KHz Bandbreite 
-* 29,0-29,1 MHz: Alle Sendearten
-* 29,1-29,2 MHz: Alle Sendearten, Schmalband-FM simplex - 10 Kanäle im 10 kHz-Raster
-* 29,2-29,3 MHz: Alle Sendearten, Digimode, automatische digitale Stationen
-
-# Quellen
+Die Software ist offen, sodass eine Fortierung in ein 10..15m-Handfunkgerät möglich sein sollte.
+## Frequenzbänder und Aktivitätszentren
+### Quellen
 * [DARC Bandpläne](http://www.darc.de/der-club/referate/hf/bandplaene/):<br> 
   ➜ [Interpretationshilfe Kurzwelle](http://www.darc.de/fileadmin/filemounts/referate/hf/Erlaeuterungen_zum_IARU_Region_1_Bandplan_17Juni2016.pdf)<br> 
   ➜ [Kurzwellen-Bandplan](http://www.darc.de/fileadmin/filemounts/referate/hf/Region_1_Bandplan_2Seiten_farbig_deutsch_01Juni2016_v2a.pdf)
+
+### 15m-Band (2,7 kHz Bandbreite)
+* 21151-21450 kHz: Alle Sendearten<br>
+ 21180 kHz: Aktivitätszentrum digitale Sprache
+
+### 10m-Band
+**2,7 kHz Bandbreite**
+* 28,3-29,0 MHz: Alle Sendearten<br>
+ 28330 kHz: Aktivitätszentrum digitale Sprache
+
+**6 KHz Bandbreite** 
+* 29,0-29,1 MHz: Alle Sendearten
+* 29,1-29,2 MHz: Alle Sendearten, Schmalband-FM simplex - 10 Kanäle im 10 kHz-Raster
+* 29,2-29,3 MHz: Alle Sendearten, Digimode, automatische digitale Stationen
