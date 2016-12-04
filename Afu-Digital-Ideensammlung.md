@@ -13,7 +13,7 @@ Kandidaten für eine Hardware-Basis:
 
 Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe eines 11m-CB-Handfunkgerätes** angestrebt werden, vorzugsweise mit 9,9W EIRP und tauglich für den KFZ-Einbau. Mit BEMFV-Anzeige sind die Bänder 10m und 15m für Klasse E bis 100W PEP zugelassen.
 
-Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, das enspricht etwa der Bandbreite von dPMR/DMR446, es gibt also bereits geeignete Verfahren.
+Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, das enspricht etwa der Bandbreite von dPMR/DMR446, es gibt also bereits etablierte Verfahren.
 
 **Digitale Sprache mit 2,7 kHz Bandbreite** und guter Sprachqualität sind eine interessante Herausforderung; der [➜Codec2](https://de.wikipedia.org/wiki/Codec2) z.B. erscheint geeignet, denn er kennt Bitraten von 1.200 bis 3.200 Bit/s.
 
