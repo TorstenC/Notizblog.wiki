@@ -25,6 +25,14 @@ SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel / g
 **FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/), [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification) und [➜funkamateur.de Nachrichtenarchiv vom 2013-03-20](http://www.funkamateur.de/nachrichtendetails/items/DV_KW1303.html)).
 
 Die Software ist offen, sodass eine Portierung in ein 10..15m-Handfunkgerät möglich sein sollte.
+
+### D-Star
+Laut [➜D-Star DL-Repeaterliste](http://www.a23-wertheim.de/downloads/d-star/repeater-listen/file/7-offizielle-d-star-repeaterliste-dl-von-dl2hck-und-db7mj) gibt es vier D-Star-Relais in Deutschland:
+*   19. DB0CW Lindlar / Gummersbach 29.25MHz
+* 104. DB0MYK Gänsehals (Mendig / Eifel) 29.28MHz
+* 170. DF0WUN Bischofsgrün 29.22MHz
+* 183. DM0HMB Hamburg 29.29MHz
+
 ## Frequenzbänder und Aktivitätszentren
 ### Quellen
 * [DARC Bandpläne](http://www.darc.de/der-club/referate/hf/bandplaene/):<br> 
@@ -44,3 +52,6 @@ Die Software ist offen, sodass eine Portierung in ein 10..15m-Handfunkgerät mö
 * 29,0-29,1 MHz: Alle Sendearten
 * 29,1-29,2 MHz: Alle Sendearten, Schmalband-FM simplex - 10 Kanäle im 10 kHz-Raster
 * 29,2-29,3 MHz: Alle Sendearten, Digimode, automatische digitale Stationen
+
+***
+[➜Link zum Thread auf Amateurfunk-Forum.de](http://forum.db3om.de/ftopic25358.html)
