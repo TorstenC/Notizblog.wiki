@@ -14,6 +14,8 @@ Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe ein
 Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, das enspricht etwa der Bandbreite von dPMR/DMR446, es gibt also bereits geeignete Verfahren.
 
 **Digitale Sprache mit 2,7 kHz Bandbreite** und guter Sprachqualität sind eine interessante Herausforderung; der [➜Codec2](https://de.wikipedia.org/wiki/Codec2) z.B. erscheint geeignet, denn er kennt Bitraten von 1.200 bis 3.200 Bit/s.
+
+**FreeDV** arbeitet mit 1450 Bit/s, Codec2 und DQPSK mit 1125 Hz Bandbreite; QSOs finden vor allem im 40m- und im 20m-Band statt, wo sie Klasse-E-Amateurfunker ausgeschlossen sind (siehe [➜FreeDV bei darc.de](http://www.darc.de/der-club/referate/hf/digimodes/freedv/) und [➜Spezifikation im WIKI](http://freedv.org/tiki-index.php?page=FreeDV+Specification)).
 ## 15m-Band (2,7kHz Bandbreite)
 * 21151-21450 kHz: Alle Sendearten<br>
  21180 kHz: Aktivitätszentrum digitale Sprache
