@@ -1,15 +1,15 @@
 Mit "Afu Digital" ist hier Telefonie (digitale Sprache) mit zusätzlichen Daten (GPS, Rufzeichen, ...) gemeint.
-# DMR & co. (2m, 70cm)
+# DMR & Co. (2m, 70cm)
 Es gibt fertige Geräte, teilweise aus dem Betriebsfunk mit sog. Codeplugs konfigurierbar. Rufzeichen werden nur für DMR-IDs angezeigt, die im Adressbuch des einzelnen Funkgeräts hinterlegt sind. Der Wertebereich der DMR-IDs erlaubt keine generische Regel, um DMR-ID und Rufzeichen aufeinander abzubilden (vgl. HamNet-Telefonnummern).
 
 Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine Umgestaltung durch Hobbybastler.
 # Digitale Sprache auf Kurzwelle
-Es gibt bereits Ansätze wie FreeDV und D-Star ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, ganz neue und bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
+Es gibt zwar bereits Ansätze wie FreeDV und D-Star ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktionen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
 Open-Source-Kandidaten als Basis für ein _„Proof-Of-Concept“_:
-* Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x))
-* Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm))
-* mcHF ([➜Homepage](https://www.amateurfunk-sulingen.de/mchf-projekt/), [➜Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15))
+* Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x)) mit AD9866 12-Bit 80-MSPS Breitband-Frontend
+* Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm)) z.B. mit 194kHz-Audio-Frontend
+* mcHF ([➜Homepage](https://www.amateurfunk-sulingen.de/mchf-projekt/), [➜Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15)) mit WM8731 24-Bit 96-MSPS Frontend
 
 Um eine gewisse Verbreitung zu erreichen, sollte ein **Gerät in der Größe eines 11m-CB-Handfunkgerätes** angestrebt werden, vorzugsweise mit 9,9W EIRP und tauglich für den KFZ-Einbau. Mit BEMFV-Anzeige sind die Bänder 10m und 15m für Klasse E bis 100W PEP zugelassen.
 
@@ -18,7 +18,7 @@ Oberhalb von 29 MHz sind Verfahren mit einer **6 KHz-Bandbreite** möglich, da
 **Digitale Sprache mit 2,7 kHz Bandbreite** und guter Sprachqualität sind eine interessante Herausforderung; der [➜Codec2](https://de.wikipedia.org/wiki/Codec2) z.B. erscheint geeignet, denn er kennt Bitraten von 1.200 bis 3.200 Bit/s.
 
 ## Relais
-SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel / gleichzeitig auf mehreren Kanälen vermitteln. Ein [➜HackRF One](https://greatscottgadgets.com/hackrf/) würde beide Bänder (10m und 15m) abdecken, ein **Red Pitaya** ([➜Forum](http://forum.cq-nrw.de/viewforum.php?f=5)) sogar den gesammten Bereich von 10m bis 160m. Vorausgesetzt, die BNetzA erteilt dazu die Genehmigung.
+SDR-Transceiver mit entsprechend breitbandigen PA und LNA könnten parallel / gleichzeitig auf mehreren Kanälen vermitteln. Ein [➜HackRF One](https://greatscottgadgets.com/hackrf/) würde beide Bänder (10m und 15m) abdecken, ein **Red Pitaya** ([➜Forum](http://forum.cq-nrw.de/viewforum.php?f=5)) oder ein **Hermes Lite 2.0** sogar den gesammten Bereich von 10m bis 160m. Vorausgesetzt, die BNetzA erteilt dazu die Genehmigung.
 
 ## Bestehende Ansätze
 ### FreeDV
