@@ -6,6 +6,8 @@ Sowohl Hard- als auch Software sind _„closed source“_ und ermöglichen keine
 # Digitale Sprache auf Kurzwelle
 Es gibt zwar bereits Ansätze wie **FreeDV**, **D-Star** und **C4FM** ([siehe unten](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze)), aber die niedrigen Frequenzen unter 30MHz würden es Hobbybastlern erlauben, bessere Amateurfunk-Transceiver (**S**oftware-**D**efined-**R**adio) **mit ganz neuen Funktions-Ideen** und zu entwickeln, z.B. auf Basis eines „Red Pitaya“ (Direktsampler) oder (preiswerter) mit Mischer und geeigneten Mikrocontrollern.
 
+Vorzugsweise sollte man dabei die [bestehenden Ansätze](https://github.com/TorstenC/Notizblog/wiki/Afu-Digital-Ideensammlung#bestehende-ans%C3%A4tze) erweitern und versuchen, dazu abwärtskompatibel bleiben.
+
 Open-Source-Kandidaten als Basis für ein _„Proof-Of-Concept“_:
 * Hermes Lite 2.0 ([➜Homepage](https://github.com/softerhardware/Hermes-Lite/wiki/Hermes-Lite-2.0), [➜Wiki](http://www.hermeslite.com/#hermes-lite-2-x)) mit AD9866 12-Bit 80-MSPS Breitband-Frontend
 * Lima-SDR ([➜Homepage](http://www.darc.de/der-club/distrikte/l/ortsverbaende/02/lima-sdr/), [➜U02-SDR](http://www.dj0abr.de/german/technik/limaSDR/U02_SDR.htm)) z.B. mit 194kHz-Audio-Frontend
