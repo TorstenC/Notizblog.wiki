@@ -14,6 +14,7 @@ Diese Liste ist, damit ich bei der nächsten Bestellung nix vergesse, oder um an
 |----:|:---------------:|:------------------------|:--
 |  20 | HALTER 1XUM3-LF | AA Halter               | für Akku-Lader und Sicherungs-Test
 |   3 | RECYKO 4XAA     | 4 x AA ReadyToUse       |
+|   3 | JOK 40 026      | Präzisionsabisolierer   |
 
 ### Mouser
 | Anz | Nr              | Bezeichnung             | Kommentar
