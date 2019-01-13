@@ -14,6 +14,7 @@ Schaltplan siehe
 
 * [Datenblatt](http://www.st.com/web/en/resource/technical/document/datasheet/CD00161566.pdf)
 * [Referenzhandbuch](http://www.st.com/web/en/resource/technical/document/reference_manual/CD00171190.pdf)
+* Heise-Artikel [Blue Pill mit ARM](https://www.heise.de/developer/artikel/Keine-bittere-Pille-die-Blue-Pill-mit-ARM-Cortex-M3-4009580.html)
 
 **STM32F030C8T6**
 
