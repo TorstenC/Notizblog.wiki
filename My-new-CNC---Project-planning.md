@@ -18,3 +18,6 @@ Later, the stepper motors may be replaced by BLDC motors and a DIY controller.
 If milling/routing is not sufficient, I'll try a [Laser Module with Built-in Air Assist Metal Nozzle like this](https://www.aliexpress.com/item/1005003708312626.html).
 
 ... to be continued ...
+
+Further links:
+* [CNC14 Fräsenbau](https://www.cnc14.de/)
