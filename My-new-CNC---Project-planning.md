@@ -2,7 +2,7 @@ After some disappointing experiences with [this cheap 7.5W laser cutter](https:/
 [CNC milling router on the wall (German)](https://www.youtube.com/watch?v=zjSBO9C6fgA&t=361s)    
 With such a vertical mounting, the (not exhausted) swarfs do not remain on the workpiece and fall down. In addition, it is easier to compensate the weight of the spindle or the milling machine on the X axis with a pulley and a counterweight than on the Z axis.
 
-Current plan (to te updated)
+Current plan (modification of the ["Volksfräse"](https://www.unclephil.de/volksfr%C3%A4se-vf1), to te updated)
 * Use [3030 constructional profiles like these](https://vslot-poland.com/constructional-profiles-3030)
 * For the prototype use [V-Slot POMs like these](https://www.amazon.de/dp/B07SJ3VZ68)
 * For the prototype use one of these controllers:
