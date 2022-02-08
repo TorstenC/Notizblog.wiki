@@ -11,8 +11,10 @@ Current plan (to te updated)
     * [CNC xPRO V5 like this](https://www.spark-concepts.com/cnc-xpro-v5/) ([AliExpress](https://www.aliexpress.com/item/1005003007404156.html))
 * For the prototype (milling/routing) don't buy a [Spindle Motor + Frequency Drive Inverter like this](https://www.aliexpress.com/item/32812522702.html) but use:
     * My Dremel or
-    * my [overhead router](https://www.lidl.de/p/parkside-oberfrase-pof-1200-d3/p100338879)
+    * my [overhead router](https://www.lidl.de/p/parkside-oberfrase-pof-1200-d3/p100338879).
 
-Later, the stepper motors may be replaced by BLDC motors and a DIY controller
+Later, the stepper motors may be replaced by BLDC motors and a DIY controller.
+
+If is not sufficient, I'll try a [Laser Module with Built-in Air Assist Metal Nozzle like this](https://www.aliexpress.com/item/1005003708312626.html).
 
 ... to be continued ...
